@@ -1,0 +1,6 @@
+# Also: py -3 -m pip install -e .
+numpy
+rasterio
+netCDF4
+scipy
+pyproj

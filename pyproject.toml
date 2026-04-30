@@ -1,24 +1,27 @@
+[project]
+name = "tempo-no2-vcd-from-scratch"
+version = "0.1.0"
+description = "Three-branch TEMPO NO2 VCD → common plume recipe → mass (kg)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "rasterio>=1.3",
+    "netCDF4>=1.6",
+    "scipy>=1.11",
+    "pyproj>=3.6",
+]
+
+[project.scripts]
+tempo-plume-pipeline = "tempo_no2_scratch.run_pipeline:main"
+tempo-rebuild-run-csv = "tempo_no2_scratch.rebuild_run_summary:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
 [build-system]
 requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
-[project]
-name = "eaton-vcd-adj"
-version = "0.1.0"
-description = "Custom profile AMF (AMF_adj) and VCD_adj helper for TEMPO + Eaton"
-readme = "README.md"
-requires-python = ">=3.10"
-dependencies = [
-  "numpy",
-  "rasterio",
-  "netCDF4",
-  "scipy",
-  "pyproj",
-]
-
-[project.optional-dependencies]
-dev = ["ruff"]
-
 [tool.setuptools.packages.find]
-where = ["."]
-include = ["eaton_vcd_adj*"]
+where = ["src"]

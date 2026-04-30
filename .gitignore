@@ -1,12 +1,14 @@
+smoke/
+outputs/
 .venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-.mypy_cache/
+*.egg-info/
 dist/
 build/
-*.egg-info/
-output/
-*.tif
-*.tiff
+
+# Large local datasets (keep out of Git)
 *.nc
+*.tif
+~$*
